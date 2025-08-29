@@ -33,7 +33,7 @@ rulinalg = "0.4.2"
 # The `wasm-bindgen` crate provides the bare minimum functionality needed
 # to interact with JavaScript.
 [dependencies.wasm-bindgen]
-version = "0.2.63"
+version = "0.2.88"
 features = ["serde-serialize"]
 
 # `wee_alloc` is a tiny allocator for wasm that is only ~1K in code size
@@ -83,7 +83,8 @@ dwarf-debug-info = false
 # `wasm-opt` is on by default in for the release profile, but it can be
 # disabled by setting it to `false`
 [package.metadata.wasm-pack.profile.release]
-wasm-opt = ['-O']
+# wasm-opt = ['-O']
+wasm-opt = false
 
 [package.metadata.wasm-pack.profile.release.wasm-bindgen]
 debug-js-glue = false
